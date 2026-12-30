@@ -5,7 +5,7 @@
     {
       "name": "aner-skills",
       "source": "./",
-      "description": "critical-thinking-viz: argument maps, Venn diagrams and infographics for spotting critical thinking errors."
+      "description": "critical-thinking-viz: argument maps, Venn diagrams and infographics for spotting critical thinking errors; host-security-check: read-only Linux security audit."
     }
   ]
 }
